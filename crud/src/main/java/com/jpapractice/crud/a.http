@@ -1,0 +1,3 @@
+DELETE http://localhost:5000/persons/
+Content-Type: application/json
+
